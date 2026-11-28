@@ -1,0 +1,22 @@
+Estatistica de 50 execucoes de SharedBufferTest (buffer nao sincronizado)
+
+Soma lida pelo consumidor -> quantidade de execucoes
+  -2 -> 1
+   0 -> 2
+   3 -> 5
+   4 -> 3
+   5 -> 7
+   6 -> 4
+   7 -> 2
+   8 -> 8
+   9 -> 1
+  10 -> 2
+  11 -> 4
+  12 -> 4
+  13 -> 3
+  14 -> 2
+  15 -> 2
+
+Execucoes em que o consumidor leu -1: 26 de 50
+Execucoes na ordem correta (escreve 1, le 1, ..., escreve 4, le 4): 1 de 50
+Execucoes com soma 10: 2 de 50 (uma delas com a ordem errada: 2+2+2+4)
